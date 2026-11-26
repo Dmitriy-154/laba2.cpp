@@ -6,7 +6,7 @@
 constexpr std::size_t SET_BUCKETS = 17;
 
 struct Set {
-    SList buckets[SET_BUCKETS];   // вместо vector<SList>
+    SList buckets[SET_BUCKETS];   
     std::size_t n = 0;
 };
 
