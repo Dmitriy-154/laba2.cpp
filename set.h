@@ -1,10 +1,12 @@
 #pragma once
 #include "slist.h"
 #include "massiv.h"
-#include <vector>
+#include <cstddef>
+
+constexpr std::size_t SET_BUCKETS = 17;
 
 struct Set {
-    std::vector<SList> buckets = std::vector<SList>(17);
+    SList buckets[SET_BUCKETS];   // вместо vector<SList>
     std::size_t n = 0;
 };
 
